@@ -347,9 +347,9 @@ for x, y in pitchers.groupby('Pitcher'):
     plt.show()
 ```
 
-    C:\Users\Lucas\AppData\Local\Temp\ipykernel_32632\1956942140.py:9: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+    C:\Users\Lucas\AppData\Local\Temp\ipykernel_20296\1956942140.py:9: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
       pitchers['Results'] = results
-    C:\Users\Lucas\AppData\Local\Temp\ipykernel_32632\1956942140.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+    C:\Users\Lucas\AppData\Local\Temp\ipykernel_20296\1956942140.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
       pitchers['Strike'] = pitchers['Results'] == 'Strike'
 
 ![](readme_files/figure-commonmark/cell-6-output-2.png)
@@ -463,9 +463,9 @@ for x, y in hitters.groupby('Batter'):
     plt.show()
 ```
 
-    C:\Users\Lucas\AppData\Local\Temp\ipykernel_32632\890828758.py:9: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+    C:\Users\Lucas\AppData\Local\Temp\ipykernel_20296\890828758.py:9: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
       hitters['Decision'] = decisions
-    C:\Users\Lucas\AppData\Local\Temp\ipykernel_32632\890828758.py:11: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+    C:\Users\Lucas\AppData\Local\Temp\ipykernel_20296\890828758.py:11: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
       hitters['Swing'] = (hitters['Decision'] == 'Swing')
 
 ![](readme_files/figure-commonmark/cell-8-output-2.png)
